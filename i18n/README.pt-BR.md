@@ -86,10 +86,11 @@ Para quem cria em chinês, a Xiaoyingjiang Studio mantém estes guias e registro
 
 Compilado automaticamente a partir das fontes citadas, com descrições de IA. Os projetos não foram executados de forma independente e os direitos de reutilização precisam ser verificados.
 
-[Ver o catálogo completo (4)](../catalog/README.pt-BR.md)
+[Ver o catálogo completo (5)](../catalog/README.pt-BR.md)
 
 | Recurso | Descrição |
 | --- | --- |
+| [jvsouza01/Maquinadevideos](<https://github.com/jvsouza01/maquinadevideos>)<br><sub>Vídeos e exemplos</sub> | Estúdio de vídeo programático multipipeline descrito pelo autor; o README afirma que um pipeline promocional é construído de forma declarativa com HyperFrames, junto a Python, FFmpeg, Edge-TTS, Puppeteer e GSAP. |
 | [Jtensetti/arkivX](<https://github.com/jtensetti/arkivx>)<br><sub>Projetos</sub> | Um README em sueco descreve um projeto de vídeos curtos em lote que usa modelos HyperFrames com GSAP e variáveis para gerar vídeos renderizados. |
 | [jolangker/content-engine](<https://github.com/jolangker/content-engine>)<br><sub>Projetos</sub> | Repositório de motor de conteúdo cujo README descreve quadros criativos reutilizáveis para produzir vídeos curtos, do briefing e pesquisa até uma etapa de HyperFrames. |
 | [johnviklund/j-skills](<https://github.com/johnviklund/j-skills>)<br><sub>Ferramentas e integrações</sub> | O README do j-skills menciona instalar as skills próprias do HyperFrames e desativar sua telemetria para uma etapa de vídeo que converte uma página web em MP4. |

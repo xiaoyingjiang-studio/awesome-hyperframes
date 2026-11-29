@@ -6,6 +6,17 @@ Automatically compiled from cited sources, with AI-written summaries. Projects h
 
 [Back to the homepage](../README.md#automated-catalog)
 
+## Videos & examples
+
+### [jvsouza01/Maquinadevideos](<https://github.com/jvsouza01/maquinadevideos>)
+
+An author-described multi-pipeline programmatic video studio whose README says one promo pipeline is built declaratively with HyperFrames, alongside Python, FFmpeg, Edge-TTS, Puppeteer and GSAP.
+
+- Repository owner / author: jvsouza01
+- License metadata (unverified): Not established
+- Sources: [github-search:"hyperframes-studio" in:name,description,readme fork:false archived:false is:public](<https://github.com/search?q=%22hyperframes-studio%22+in%3Aname%2Cdescription%2Creadme+fork%3Afalse+archived%3Afalse+is%3Apublic&type=repositories>) · [repository-readme](<https://github.com/jvsouza01/maquinadevideos/blob/main/README.md>)
+- AI summary: deepseek-v4.1-flash · 2026-11-29
+
 ## Tools & integrations
 
 ### [johnviklund/j-skills](<https://github.com/johnviklund/j-skills>)

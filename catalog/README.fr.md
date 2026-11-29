@@ -6,6 +6,17 @@ Compilation automatique des sources citées, avec des descriptions rédigées pa
 
 [Retour à l’accueil](../i18n/README.fr.md#automated-catalog)
 
+## Vidéos et exemples
+
+### [jvsouza01/Maquinadevideos](<https://github.com/jvsouza01/maquinadevideos>)
+
+Studio vidéo programmatique multi-pipeline décrit par l'auteur ; son README indique qu'un pipeline promotionnel est construit de façon déclarative avec HyperFrames, aux côtés de Python, FFmpeg, Edge-TTS, Puppeteer et GSAP.
+
+- Propriétaire du dépôt / auteur: jvsouza01
+- Métadonnées de licence (non vérifiées): Non établi
+- Sources: [github-search:"hyperframes-studio" in:name,description,readme fork:false archived:false is:public](<https://github.com/search?q=%22hyperframes-studio%22+in%3Aname%2Cdescription%2Creadme+fork%3Afalse+archived%3Afalse+is%3Apublic&type=repositories>) · [repository-readme](<https://github.com/jvsouza01/maquinadevideos/blob/main/README.md>)
+- Description par l’IA: deepseek-v4.1-flash · 2026-11-29
+
 ## Outils et intégrations
 
 ### [johnviklund/j-skills](<https://github.com/johnviklund/j-skills>)

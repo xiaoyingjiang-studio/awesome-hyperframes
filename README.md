@@ -98,10 +98,11 @@ For readers working in Chinese, these community guides and example notes are mai
 
 Automatically compiled from cited sources, with AI-written summaries. Projects have not been independently run and reuse rights still need checking.
 
-[Browse the full catalog (4)](catalog/README.md)
+[Browse the full catalog (5)](catalog/README.md)
 
 | Resource | Description |
 | --- | --- |
+| [jvsouza01/Maquinadevideos](<https://github.com/jvsouza01/maquinadevideos>)<br><sub>Videos & examples</sub> | An author-described multi-pipeline programmatic video studio whose README says one promo pipeline is built declaratively with HyperFrames, alongside Python, FFmpeg, Edge-TTS, Puppeteer and GSAP. |
 | [Jtensetti/arkivX](<https://github.com/jtensetti/arkivx>)<br><sub>Projects</sub> | A Swedish-language README describes a short-video batch project that uses HyperFrames templates with GSAP and variables to produce rendered videos. |
 | [jolangker/content-engine](<https://github.com/jolangker/content-engine>)<br><sub>Projects</sub> | A content-engine repository whose README describes reusable creative boards driving short-form video production, from brief and research through a HyperFrames step. |
 | [johnviklund/j-skills](<https://github.com/johnviklund/j-skills>)<br><sub>Tools & integrations</sub> | The j-skills README mentions installing HyperFrames' own skills and turning off its telemetry for a video step that converts a web page into MP4. |

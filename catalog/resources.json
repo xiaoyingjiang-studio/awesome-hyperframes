@@ -171,8 +171,51 @@
       "title": "Jtensetti/arkivX",
       "url": "https://github.com/jtensetti/arkivx",
       "verification": "source-text-only"
+    },
+    "url:https://github.com/jvsouza01/maquinadevideos": {
+      "ai": {
+        "generated_at": "2026-11-29T06:44:43+00:00",
+        "input_hash": "2a62a088ac41b6ba8ba71dd601fab3e65c2608c13776e67c5e56495909ced504",
+        "model": "deepseek-v4.1-flash",
+        "prompt_version": 4
+      },
+      "author": "jvsouza01",
+      "category": "作品与案例",
+      "entry": "HyperFrames 框架",
+      "evidence": [
+        {
+          "blob_sha": null,
+          "detail": "搜索命中仅代表候选相关性，尚未核对实际使用。",
+          "id": "github-search:\"hyperframes-studio\" in:name,description,readme fork:false archived:false is:public",
+          "observed_at": "2026-11-25T07:24:49+00:00",
+          "url": "https://github.com/search?q=%22hyperframes-studio%22+in%3Aname%2Cdescription%2Creadme+fork%3Afalse+archived%3Afalse+is%3Apublic&type=repositories"
+        },
+        {
+          "blob_sha": "e52ec6bf57662d1b72ebfad1f7d393a5ac6d751a",
+          "detail": "> Estúdio programático multi-pipeline para geração, montagem e renderização determinística de vídeos com **Python, FFmpeg, Edge-TTS, Puppeteer, GSAP e HyperFrames**. - [Pipeline 3 — `vistarumo-promo` (Promo 16:9 Declarativo em HyperFrames +",
+          "id": "repository-readme",
+          "observed_at": "2026-11-25T07:57:40+00:00",
+          "url": "https://github.com/jvsouza01/Maquinadevideos/blob/main/README.md"
+        }
+      ],
+      "id": "url:https://github.com/jvsouza01/maquinadevideos",
+      "license_spdx": null,
+      "origin": "社区仓库搜索线索",
+      "summaries": {
+        "de": "Vom Autor beschriebenes programmatisches Video-Studio mit mehreren Pipelines; laut README wird eine Promo-Pipeline deklarativ mit HyperFrames sowie Python, FFmpeg, Edge-TTS, Puppeteer und GSAP umgesetzt.",
+        "en": "An author-described multi-pipeline programmatic video studio whose README says one promo pipeline is built declaratively with HyperFrames, alongside Python, FFmpeg, Edge-TTS, Puppeteer and GSAP.",
+        "es": "Estudio de vídeo programático multipipeline descrito por el autor; su README indica que una canalización promocional se construye de forma declarativa con HyperFrames, junto a Python, FFmpeg, Edge-TTS, Puppeteer y GSAP.",
+        "fr": "Studio vidéo programmatique multi-pipeline décrit par l'auteur ; son README indique qu'un pipeline promotionnel est construit de façon déclarative avec HyperFrames, aux côtés de Python, FFmpeg, Edge-TTS, Puppeteer et GSAP.",
+        "ja": "作者が説明するマルチパイプラインのプログラマティック動画スタジオで、README ではプロモ用パイプラインの一つを HyperFrames で宣言的に構築し、Python、FFmpeg、Edge-TTS、Puppeteer、GSAP を併用するとされています。",
+        "ko": "작성자가 설명하는 다중 파이프라인 프로그래매틱 비디오 스튜디오로, README에는 프로모 파이프라인 하나를 HyperFrames로 선언적으로 구축하고 Python, FFmpeg, Edge-TTS, Puppeteer, GSAP을 함께 사용한다고 적혀 있습니다.",
+        "pt-BR": "Estúdio de vídeo programático multipipeline descrito pelo autor; o README afirma que um pipeline promocional é construído de forma declarativa com HyperFrames, junto a Python, FFmpeg, Edge-TTS, Puppeteer e GSAP.",
+        "zh-CN": "作者自述的多管线程序化视频工作室，README 称其中一条宣传片管线以 HyperFrames 声明式构建，并结合 Python、FFmpeg、Edge-TTS、Puppeteer 与 GSAP。"
+      },
+      "title": "jvsouza01/Maquinadevideos",
+      "url": "https://github.com/jvsouza01/maquinadevideos",
+      "verification": "source-text-only"
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-25T09:07:11+00:00"
+  "updated_at": "2026-11-29T06:44:43+00:00"
 }

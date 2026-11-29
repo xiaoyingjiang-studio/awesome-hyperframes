@@ -86,10 +86,11 @@ Für die Arbeit auf Chinesisch pflegt Xiaoyingjiang Studio diese Anleitungen und
 
 Automatisch aus den genannten Quellen zusammengestellt, mit KI-Beschreibungen. Die Projekte wurden nicht unabhängig ausgeführt; Nutzungsrechte müssen noch geprüft werden.
 
-[Vollständigen Katalog öffnen (4)](../catalog/README.de.md)
+[Vollständigen Katalog öffnen (5)](../catalog/README.de.md)
 
 | Ressource | Beschreibung |
 | --- | --- |
+| [jvsouza01/Maquinadevideos](<https://github.com/jvsouza01/maquinadevideos>)<br><sub>Videos und Beispiele</sub> | Vom Autor beschriebenes programmatisches Video-Studio mit mehreren Pipelines; laut README wird eine Promo-Pipeline deklarativ mit HyperFrames sowie Python, FFmpeg, Edge-TTS, Puppeteer und GSAP umgesetzt. |
 | [Jtensetti/arkivX](<https://github.com/jtensetti/arkivx>)<br><sub>Projekte</sub> | Ein schwedisches README beschreibt ein Kurzvideo-Batchprojekt, das HyperFrames-Vorlagen mit GSAP und Variablen zur Erzeugung gerenderter Videos nutzt. |
 | [jolangker/content-engine](<https://github.com/jolangker/content-engine>)<br><sub>Projekte</sub> | Ein Content-Engine-Repository, dessen README wiederverwendbare Creative Boards für Kurzvideo-Produktion beschreibt, vom Briefing und der Recherche bis zu einem HyperFrames-Schritt. |
 | [johnviklund/j-skills](<https://github.com/johnviklund/j-skills>)<br><sub>Werkzeuge und Integrationen</sub> | Die j-skills-README erwähnt die Installation der HyperFrames-eigenen Skills und das Abschalten der Telemetrie für einen Videoschritt, der eine Webseite in MP4 umwandelt. |

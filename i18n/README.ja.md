@@ -86,10 +86,11 @@ HeyGen の公式プロジェクトから始めましょう。ソースで構成�
 
 引用元に基づいて自動整理し、AI が紹介文を作成します。プロジェクトの実行や再利用権は独立に確認していません。
 
-[全件を見る (4)](../catalog/README.ja.md)
+[全件を見る (5)](../catalog/README.ja.md)
 
 | リソース | 紹介 |
 | --- | --- |
+| [jvsouza01/Maquinadevideos](<https://github.com/jvsouza01/maquinadevideos>)<br><sub>動画と制作例</sub> | 作者が説明するマルチパイプラインのプログラマティック動画スタジオで、README ではプロモ用パイプラインの一つを HyperFrames で宣言的に構築し、Python、FFmpeg、Edge-TTS、Puppeteer、GSAP を併用するとされています。 |
 | [Jtensetti/arkivX](<https://github.com/jtensetti/arkivx>)<br><sub>プロジェクト</sub> | スウェーデン語の README が、HyperFrames テンプレートと GSAP・変数を用いてレンダリング動画を生成するショート動画バッチ案件を説明しています。 |
 | [jolangker/content-engine](<https://github.com/jolangker/content-engine>)<br><sub>プロジェクト</sub> | コンテンツエンジンのリポジトリで、README は再利用可能なクリエイティブボードでショート動画制作を進め、ブリーフと調査から HyperFrames 工程に至ると述べています。 |
 | [johnviklund/j-skills](<https://github.com/johnviklund/j-skills>)<br><sub>ツールと連携</sub> | j-skills の README は、Web ページを MP4 に変換する動画ステップ向けに HyperFrames 自身のスキルを導入し、テレメトリを無効にすることを述べています。 |

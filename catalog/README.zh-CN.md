@@ -6,6 +6,17 @@
 
 [返回首页](../i18n/README.zh-CN.md#automated-catalog)
 
+## 作品与案例
+
+### [jvsouza01/Maquinadevideos](<https://github.com/jvsouza01/maquinadevideos>)
+
+作者自述的多管线程序化视频工作室，README 称其中一条宣传片管线以 HyperFrames 声明式构建，并结合 Python、FFmpeg、Edge-TTS、Puppeteer 与 GSAP。
+
+- 仓库所有者 / 作者: jvsouza01
+- 许可元数据（未核实）: 尚未确认
+- 来源: [github-search:"hyperframes-studio" in:name,description,readme fork:false archived:false is:public](<https://github.com/search?q=%22hyperframes-studio%22+in%3Aname%2Cdescription%2Creadme+fork%3Afalse+archived%3Afalse+is%3Apublic&type=repositories>) · [repository-readme](<https://github.com/jvsouza01/maquinadevideos/blob/main/README.md>)
+- AI 简介: deepseek-v4.1-flash · 2026-11-29
+
 ## 工具与集成产品
 
 ### [johnviklund/j-skills](<https://github.com/johnviklund/j-skills>)

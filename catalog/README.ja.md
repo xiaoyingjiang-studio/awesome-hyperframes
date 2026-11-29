@@ -6,6 +6,17 @@
 
 [ホームに戻る](../i18n/README.ja.md#automated-catalog)
 
+## 動画と制作例
+
+### [jvsouza01/Maquinadevideos](<https://github.com/jvsouza01/maquinadevideos>)
+
+作者が説明するマルチパイプラインのプログラマティック動画スタジオで、README ではプロモ用パイプラインの一つを HyperFrames で宣言的に構築し、Python、FFmpeg、Edge-TTS、Puppeteer、GSAP を併用するとされています。
+
+- リポジトリ所有者 / 作者: jvsouza01
+- ライセンス情報（未確認）: 未確認
+- 出典: [github-search:"hyperframes-studio" in:name,description,readme fork:false archived:false is:public](<https://github.com/search?q=%22hyperframes-studio%22+in%3Aname%2Cdescription%2Creadme+fork%3Afalse+archived%3Afalse+is%3Apublic&type=repositories>) · [repository-readme](<https://github.com/jvsouza01/maquinadevideos/blob/main/README.md>)
+- AI 紹介文: deepseek-v4.1-flash · 2026-11-29
+
 ## ツールと連携
 
 ### [johnviklund/j-skills](<https://github.com/johnviklund/j-skills>)

@@ -86,10 +86,11 @@ HeyGen의 공식 프로젝트부터 살펴보세요. 소스에서 구성을 확�
 
 인용된 출처를 바탕으로 자동 정리하며 소개는 AI가 작성합니다. 프로젝트를 독립적으로 실행하지 않았으며 재사용 권한은 별도 확인이 필요합니다.
 
-[전체 카탈로그 보기 (4)](../catalog/README.ko.md)
+[전체 카탈로그 보기 (5)](../catalog/README.ko.md)
 
 | 자료 | 소개 |
 | --- | --- |
+| [jvsouza01/Maquinadevideos](<https://github.com/jvsouza01/maquinadevideos>)<br><sub>영상과 예제</sub> | 작성자가 설명하는 다중 파이프라인 프로그래매틱 비디오 스튜디오로, README에는 프로모 파이프라인 하나를 HyperFrames로 선언적으로 구축하고 Python, FFmpeg, Edge-TTS, Puppeteer, GSAP을 함께 사용한다고 적혀 있습니다. |
 | [Jtensetti/arkivX](<https://github.com/jtensetti/arkivx>)<br><sub>프로젝트</sub> | 스웨덴어 README는 HyperFrames 템플릿과 GSAP, 변수를 활용해 렌더링 영상을 생성하는 숏폼 영상 배치 프로젝트를 설명합니다. |
 | [jolangker/content-engine](<https://github.com/jolangker/content-engine>)<br><sub>프로젝트</sub> | 콘텐츠 엔진 저장소로, README는 재사용 가능한 크리에이티브 보드로 숏폼 영상 제작을 진행하며 브리프와 리서치부터 HyperFrames 단계까지 이어진다고 설명합니다. |
 | [johnviklund/j-skills](<https://github.com/johnviklund/j-skills>)<br><sub>도구와 연동</sub> | j-skills README는 웹 페이지를 MP4로 변환하는 영상 단계를 위해 HyperFrames 자체 스킬을 설치하고 텔레메트리를 끄는 내용을 언급합니다. |

@@ -6,6 +6,17 @@
 
 [홈으로 돌아가기](../i18n/README.ko.md#automated-catalog)
 
+## 영상과 예제
+
+### [jvsouza01/Maquinadevideos](<https://github.com/jvsouza01/maquinadevideos>)
+
+작성자가 설명하는 다중 파이프라인 프로그래매틱 비디오 스튜디오로, README에는 프로모 파이프라인 하나를 HyperFrames로 선언적으로 구축하고 Python, FFmpeg, Edge-TTS, Puppeteer, GSAP을 함께 사용한다고 적혀 있습니다.
+
+- 저장소 소유자 / 작성자: jvsouza01
+- 라이선스 메타데이터 (미확인): 확인되지 않음
+- 출처: [github-search:"hyperframes-studio" in:name,description,readme fork:false archived:false is:public](<https://github.com/search?q=%22hyperframes-studio%22+in%3Aname%2Cdescription%2Creadme+fork%3Afalse+archived%3Afalse+is%3Apublic&type=repositories>) · [repository-readme](<https://github.com/jvsouza01/maquinadevideos/blob/main/README.md>)
+- AI 소개: deepseek-v4.1-flash · 2026-11-29
+
 ## 도구와 연동
 
 ### [johnviklund/j-skills](<https://github.com/johnviklund/j-skills>)

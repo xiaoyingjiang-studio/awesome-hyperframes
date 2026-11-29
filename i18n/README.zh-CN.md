@@ -86,10 +86,11 @@
 
 按引用来源自动整理，简介由 AI 生成；尚未独立运行工程，复用授权仍须核对。
 
-[浏览完整目录 (4)](../catalog/README.zh-CN.md)
+[浏览完整目录 (5)](../catalog/README.zh-CN.md)
 
 | 资源 | 简介 |
 | --- | --- |
+| [jvsouza01/Maquinadevideos](<https://github.com/jvsouza01/maquinadevideos>)<br><sub>作品与案例</sub> | 作者自述的多管线程序化视频工作室，README 称其中一条宣传片管线以 HyperFrames 声明式构建，并结合 Python、FFmpeg、Edge-TTS、Puppeteer 与 GSAP。 |
 | [Jtensetti/arkivX](<https://github.com/jtensetti/arkivx>)<br><sub>项目（待分类）</sub> | 瑞典语 README 描述的短视频批量项目，称用 HyperFrames 模板配合 GSAP 与变量生成渲染视频。 |
 | [jolangker/content-engine](<https://github.com/jolangker/content-engine>)<br><sub>项目（待分类）</sub> | 内容引擎仓库，README 称以可复用创意板驱动短视频生产，流程从简报、调研到 HyperFrames 环节。 |
 | [johnviklund/j-skills](<https://github.com/johnviklund/j-skills>)<br><sub>工具与集成产品</sub> | j-skills 的 README 提到安装 HyperFrames 自带技能，并关闭其遥测，用于将网页转为 MP4 的视频步骤。 |
